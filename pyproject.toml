@@ -7,3 +7,6 @@ requires-python = ">=3.11.0, <3.12"
 dependencies = [
     "mediapipe>=0.10.21",
 ]
+
+[tool.uv]
+override-dependencies = ["protobuf==5.29.6"]
